@@ -1,0 +1,12 @@
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.aps
+*.ncb
+*.opendb
+*.VC.db
+ipch/
+

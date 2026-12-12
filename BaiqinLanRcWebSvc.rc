@@ -1,0 +1,51 @@
+// ============================================================================
+// BaiqinLanRcWebSvc.rc
+// Visual Studio Resource Script
+// ----------------------------------------------------------------------------
+// 1. IDI_APPICON(101) ICON 资源: 嵌入 BaiqinLanRcWebSvc.ico, 用于桌面/任务栏/
+//    任务管理器显示的程序图标; 图标像素在编译期烧入 exe, 构建完成后删除源 ico 不影响已生成程序。
+// 2. VS_VERSION_INFO 版本信息: 版本号/版权/公司等与 LANRemoteControlWebService.rc 保持一致。
+// ============================================================================
+#pragma code_page(65001)
+
+#include <windows.h>
+
+// ---------------------------------------------------------------------------
+// 应用程序图标 (ID 101, Shell/任务栏/任务管理器取编号最小的图标组)
+// ---------------------------------------------------------------------------
+#define IDI_APPICON 101
+
+IDI_APPICON ICON "BaiqinLanRcWebSvc.ico"
+
+// ---------------------------------------------------------------------------
+// 版本信息 (文件属性 -> 详细信息)
+// ---------------------------------------------------------------------------
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION    2,41,0,0
+ PRODUCTVERSION 2,41,0,0
+ FILEFLAGSMASK  0x3fL
+ FILEFLAGS      0x0L
+ FILEOS         0x40004L
+ FILETYPE       0x1L
+ FILESUBTYPE    0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName",      "柏钦软件工作室"
+            VALUE "FileDescription",  "局域网远控设备客户端"
+            VALUE "FileVersion",      "2.42.0.0"
+            VALUE "InternalName",     "BaiqinLanRcWebSvc"
+            VALUE "LegalCopyright",   "Copyright (C) 2026 柏钦软件工作室"
+            VALUE "OriginalFilename", "BaiqinLanRcWebSvc.exe"
+            VALUE "ProductName",      "LAN Remote Control Web Service"
+            VALUE "ProductVersion",   "2.42.0.0"
+            VALUE "Comments",         "LAN 局域网设备发现与浏览器打开客户端, 分层自绘窗口 | Licensed under the Apache License, Version 2.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
